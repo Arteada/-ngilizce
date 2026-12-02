@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EnglishHub – 9, 10, 11. Sınıf İngilizce</title>
+  <meta name="description" content="9, 10 ve 11. sınıf İngilizce: ünite ünite kelime kartları, dilbilgisi, okuma, quiz ve kitap önerileri.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#app">İçeriğe geç</a>
+  <header class="top">
+    <div class="wrap top-in">
+      <a href="#/" class="brand" aria-label="Ana sayfa"><span class="logo">E</span><span>EnglishHub</span></a>
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <a href="#/grade/9" data-nav="grade/9">9. Sınıf</a>
+        <a href="#/grade/10" data-nav="grade/10">10. Sınıf</a>
+        <a href="#/grade/11" data-nav="grade/11">11. Sınıf</a>
+        <a href="#/grammar" data-nav="grammar">Dilbilgisi</a>
+        <a href="#/practice" data-nav="practice">Alıştırma</a>
+        <a href="#/study" data-nav="study">Çalış</a>
+        <a href="#/books" data-nav="books">Kitaplar</a>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="searchBtn" aria-label="Kelime ara" title="Kelime ara (/)">🔍</button>
+        <button class="icon-btn" id="themeBtn" aria-label="Karanlık / aydınlık tema" title="Tema">🌓</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menü" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="searchDlg">
+    <form method="dialog" class="search-box">
+      <input id="searchInput" type="search" placeholder="Kelime ara: İngilizce veya Türkçe…" autocomplete="off" aria-label="Kelime ara">
+      <button class="btn ghost" value="close">Kapat</button>
+    </form>
+    <ul id="searchRes" class="search-res"></ul>
+  </dialog>
+
+  <main id="app" class="wrap" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong>EnglishHub</strong> — 9, 10, 11. sınıf İngilizce çalışma sitesi. Üniteler MEB programındaki tema başlıklarını izler; alıştırma ve metinler özgündür. İlerlemen yalnızca bu tarayıcıda saklanır.</p>
+      <p><button class="link" id="exportBtn">Yedeği indir</button> · <button class="link" id="importBtn">Yedeği yükle</button> · <button class="link" id="resetBtn">İlerlemeyi sıfırla</button>
+        <input type="file" id="importFile" accept="application/json,.json" hidden></p>
+      <p class="muted" style="font-size:.85rem">Yedek dosyası ilerlemeni, notlarını, yer imlerini ve yanlış defterini içerir. Başka bir cihazda "Yedeği yükle" ile devam edebilirsin.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/glossary9.js"></script>
+  <script src="js/extras.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
